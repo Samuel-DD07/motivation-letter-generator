@@ -5,28 +5,41 @@ def ReadingFile():
 
     return resultFile
 
-def SearchWordToReplace(file):
-    MyWordToReplace = {}
-    word = ""
+nombre_de_Mission = 2
+nombre_de_Profil = 4
 
-    for i in file:
-        if(i != " " and i != "." and i != ","):
-            word += i
-        else:
-            if "_" in word:
-                MyWordToReplace[word] = "test"
-            word = ""
+def Traitement(file, m, p):
 
-    return MyWordToReplace
+    
 
-def modifTheLettreDeMotivation(dicoWord, file):
-    for i in dicoWord :
-        print("quel est ton :", i, "?")
-        dicoWord[i] = str(input())
-        file = file.replace(i, dicoWord[i])
+    return file
 
-    fileFinale = open('./test.txt', "w")
-    fileFinale.write(file)
-    fileFinale.close()
+print(Traitement(ReadingFile(), nombre_de_Mission, nombre_de_Profil))
 
-modifTheLettreDeMotivation(SearchWordToReplace(ReadingFile()), ReadingFile())
+# def SearchWordToReplace(file):
+#     MyWordToReplace = {}
+#     word = ""
+
+#     for i in file:
+#         if(i != " " and i != "." and i != "," and i != "\n"):
+#             word += i
+#         else:
+#             if "_" in word:
+#                 MyWordToReplace[word] = "test"
+#             word = ""
+
+#     return MyWordToReplace
+
+# print(SearchWordToReplace(ReadingFile()))
+
+# def modifTheLettreDeMotivation(dicoWord, file):
+#     for i in dicoWord :
+#         print("quel est votre :", i.replace("_", " "), "?")
+#         dicoWord[i] = str(input())
+#         file = file.replace(i, dicoWord[i])
+
+#     fileFinale = open('./test.txt', "w")
+#     fileFinale.write(file)
+#     fileFinale.close()
+
+# modifTheLettreDeMotivation(SearchWordToReplace(ReadingFile()), ReadingFile())
