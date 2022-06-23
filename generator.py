@@ -10,7 +10,8 @@ nombre_de_Profil = 4
 
 def Traitement(file, m, p):
 
-    
+    if(m > 1):
+        file.replace("$1", "")
 
     return file
 
