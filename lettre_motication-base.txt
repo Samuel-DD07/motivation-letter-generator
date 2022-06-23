@@ -1,7 +1,7 @@
-DORISMOND Samuel,
-06 62 13 89 59,
-samuel.dorismond@yahoo.com
-Livry-Gargan, Date_Now.
+Votre_Nom Votre_Prenom,
+Votre_Numero,
+Votre_Mail,
+Votre_Ville, Date_Now.
 
 Objet : candidature pour le poste : Poste_demandé – Référence : Référence.
 

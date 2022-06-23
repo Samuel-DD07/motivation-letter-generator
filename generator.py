@@ -1,5 +1,5 @@
 def ReadingFile():
-    file = open('/Users/samueldorismond/Desktop/Projets /Personnal-Project/Generator-Lettre-Motivation/lettre_motication-base.txt', 'r')
+    file = open('./lettre_motication-base.txt', 'r')
     resultFile = file.read()
     file.close()
 
@@ -25,7 +25,7 @@ def modifTheLettreDeMotivation(dicoWord, file):
         dicoWord[i] = str(input())
         file = file.replace(i, dicoWord[i])
 
-    fileFinale = open('/Users/samueldorismond/Desktop/Projets /Personnal-Project/Generator-Lettre-Motivation/LettreDeMotivation/test.txt', "w")
+    fileFinale = open('./test.txt', "w")
     fileFinale.write(file)
     fileFinale.close()
 
