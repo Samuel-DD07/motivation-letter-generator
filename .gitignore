@@ -1,0 +1,14 @@
+# Git ignore rules
+*.log
+.DS_Store
+.env
+.env.development.local
+.env.local
+.env.production.local
+.env.test.local
+.venv/
+build/
+dist/
+node_modules/
+target/
+venv/
